@@ -68,6 +68,25 @@
   .mono{font-family:"Cascadia Code","SF Mono",Consolas,"Liberation Mono",monospace}
 
   .sheet{width:100%; max-width:900px}
+  .lang-switch{
+    position:absolute;
+    top:0;
+    right:0;
+    font-family:"Cascadia Code","SF Mono",Consolas,monospace;
+    font-size:11px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+    color:var(--route);
+    text-decoration:none;
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:4px 12px;
+    transition:background .2s ease, color .2s ease;
+  }
+  .lang-switch:hover{
+    background:var(--route);
+    color:var(--paper);
+  }
 
   /* ---------- header ---------- */
   header.masthead{
@@ -360,6 +379,7 @@
 
 <div class="sheet">
   <header class="masthead">
+    <a class="lang-switch mono" href="en/">EN</a>
     <p class="eyebrow">Curriculum Vitae</p>
     <h1 class="name serif">Muhammad Deswendi</h1>
     <p class="tagline">Mahasiswa Sistem Informasi &nbsp;·&nbsp; Fokus IT Support &amp; Pengembangan Web</p>
